@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Number Guessing Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎮 Number Guessing Game 🎮</h1>
+<p>I have selected a number between 1 and 100.<br> Can you guess it?</p>
+
+<input type="number" id="guessInput" placeholder="Your Guess" />
+<button onclick="checkGuess()">Guess</button>
+
+<div id="message"></div>
+<div id="leaderboard" class="show"></div>
+
+<div class="top-controls">
+    <button onclick="toggleTheme()">🌗 Theme</button>
+    <button onclick="toggleSound()">🔈 Sound: <span id="soundStatus">ON</span></button>
+</div>
+
+<!-- ✅ Reliable Sound URLs -->
+<audio id="successSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+<audio id="failSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
